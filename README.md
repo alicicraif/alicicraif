@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Raif Aličić 👋
 
-<!--
-**alicicraif/alicicraif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+Power systems engineer specializing in distribution network 
+planning and investment prioritization. 
 
-Here are some ideas to get you started:
+Currently working at **Elektroprivreda Bosne i Hercegovine (EP BiH)** 
+as a Planning, Development and Investments Specialist.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+![Python]
+![PowerFactory]
+
+## ⚡ Areas of Expertise
+- Distribution Network Planning & Investment Prioritization
+- Python Automation for Power System Analysis
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/alicicraif/)
